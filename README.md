@@ -8,7 +8,31 @@ I built Practice Lab to solve a problem with distributing practice exams as file
 
 ## Product tour
 
-Both previews use the dashboard components in an isolated demo with simplified navigation. All accounts, dates, events and totals are fictional. The demo has no connection to student records or course material.
+These screenshots use the application’s interface with fictional data. The student examples were written for this walkthrough. No live student records or paid materials were loaded.
+
+## Student workspace
+
+### Choosing a session · Obsidian
+
+Learners can check their remaining access, see progress for each set and choose between self-paced practice and a timed session.
+
+![Exam library with three fictional practice sets](images/library.png)
+
+### Working against the clock · Midnight Pro
+
+In this astronomy club example, the learner is on question five. The navigator shows three completed tasks and one flagged for review. Learners work in their own Linux terminal and can keep notes beside each question.
+
+![Timed telescope checklist task with a countdown and question navigator](images/practice.png)
+
+### Checking the result · Carbon
+
+Outside a timed session, learners can look up an individual task. This example shows how to create a stargazing journal and verify its contents. Commands can be copied as a block or one line at a time.
+
+![Demo cheat sheet with separate command and verification panels](images/sheet.png)
+
+## Owner workspace
+
+The following previews use simplified navigation and synthetic activity.
 
 ### Managing access · Obsidian
 
@@ -38,4 +62,4 @@ The activity view uses the same layout. Filters narrow the log by event, browser
 - **Keep long logs usable.** Server-side filtering and pagination let owners search beyond the latest entries. Repeated events are grouped over 15 minutes.
 - **Test the boundaries.** The private project includes 78 automated checks covering access and content behavior, including denied actions and activity searches.
 
-This public portfolio contains only this overview and two demo images. The application source and course materials remain private.
+This public portfolio contains only this overview and five demo images. The application source and course materials remain private.
